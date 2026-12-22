@@ -1,3 +1,23 @@
+# Music Simulation Flask API
+
+A Flask API for downloading, storing and streaming audio with MongoDB.
+
+## Local setup
+
+These steps are based on the source and have not been tested with current dependency versions.
+
+Install Python and start MongoDB locally on `localhost:27017`. The app uses the `filedbproject` database and `audiofile` collection.
+
+Clone `https://github.com/priyatampandey/music-simulation-flask-api.git` and enter the repository directory.
+
+Create and activate a virtual environment, then install the imported packages: `python -m pip install flask pymongo librosa requests`.
+
+The existing `requirements.txt` lists `ast`, which is part of Python's standard library, and omits `requests`. Package versions are not pinned.
+
+Run `python main.py`. The app starts on port 8090 with debug mode enabled; use it locally for development.
+
+Visit `http://127.0.0.1:8090/` to check the root endpoint. The original upload and fetch examples follow below.
+
 # Implemented two api 
     ## download and save music in mongodb
 
